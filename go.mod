@@ -45,7 +45,7 @@ require (
 replace (
 	github.com/hashicorp/consul/api/v2 => github.com/hashicorp/consul/api/v2 v2.0.0
 	github.com/nats-io/nats-server/v2 => github.com/nats-io/nats-server/v2 v2.15.3
-	github.com/nats-io/nkeys => github.com/nats-io/nkeys v0.4.17
+	github.com/nats-io/nkeys => github.com/nats-io/nkeys v0.5.1
 )
 
 replace github.com/sirupsen/logrus v1.8.1 => github.com/sirupsen/logrus v1.9.4
